@@ -22,7 +22,7 @@
 
 ### 👨‍💻 About Me
 
-**Senior iOS Engineer & Release Manager** with **8+ years of experience** architecting and scaling high-traffic mobile systems — currently owning the iOS platform and release lifecycle at [**Neshan Map**](https://neshan.org/) (**20M+ active users**) alongside prior experience across FinTech and Cloud POS ecosystems.
+**Senior iOS Engineer & Release Manager** with **8+ years of experience** architecting and scaling high-traffic mobile systems — currently owning the iOS platform and release lifecycle (**20M+ active users**) alongside prior experience across FinTech and Cloud POS ecosystems.
 
 - 🏗️ **Architecture & Scale:** Clean Architecture, The Composable Architecture (TCA), Modularization, and sustaining a **99.8%+ crash-free rate**
 - ⚡ **Modern Apple Stack:** Swift 6 Concurrency (`async/await`, `Actors`, `Sendable`), CarPlay (`CPMapTemplate`), Live Activities, and on-device **CoreML**
